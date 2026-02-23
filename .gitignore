@@ -32,7 +32,6 @@ yarn-error.*
 
 # local env files
 .env*.local
-.env
 
 # typescript
 *.tsbuildinfo
@@ -50,3 +49,7 @@ app-example
 private.txt
 .idea
 android_config
+temp_auto_push.bat
+temp_interactive_push.bat
+branch_structure.json
+config.bat

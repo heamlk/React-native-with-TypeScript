@@ -3,7 +3,7 @@
   "main": "expo-router/entry",
   "version": "1.0.0",
   "scripts": {
-    "start": "npx expo start",
+    "start": "node init && npx expo start",
     "web": "npx expo start --web",
     "web:build": "npx expo export -p web",
     "android": "npx expo run:android",
